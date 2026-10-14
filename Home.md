@@ -26,7 +26,7 @@ Execução, avaliação de eficácia, histórico e relatórios são evoluções 
 
 ## Segurança e qualidade
 
-[Guia de Segurança e Qualidade](Seguranca-e-Qualidade)
+[Guia de Segurança e Qualidade](https://github.com/L03sch/sesisenaiaction-hub/wiki/Seguranca-e-Qualidade)
 
 ## Desenvolvimento e acompanhamento
 
@@ -41,3 +41,7 @@ KAN-26 e KAN-28: código integrado, mas implantação e validação no Supabase 
 ## Manutenção
 
 Atualizar esta Wiki quando houver mudanças de requisitos ou implantação. Registrar a data, o PR e a evidência de teste. Claims de conformidade LGPD ou WCAG exigem avaliação específica; esta documentação não é certificação.
+
+## Quadro de entregas
+
+[Plan-Action — Segurança, Qualidade e Entregas](https://github.com/users/FR4NC0-11/projects/1). Quadro na conta de Jean, com o repositório como destino padrão e acompanhamento de implantação vinculado ao Jira. Não há sincronização automática com o Jira.
